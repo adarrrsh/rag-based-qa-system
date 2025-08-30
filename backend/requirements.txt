@@ -1,0 +1,381 @@
+absl-py==1.4.0
+accelerate @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_01hs1v1nnb/croot/huggingface_accelerate_1689791909439/work
+acres==0.5.0
+aiohttp==3.9.3
+aioresponses==0.7.6
+aiosignal==1.3.1
+annotated-types==0.6.0
+anyio==4.3.0
+appnope==0.1.4
+APScheduler==3.10.1
+argon2-cffi==23.1.0
+argon2-cffi-bindings==21.2.0
+arrow==1.3.0
+asgiref==3.8.1
+asttokens==3.0.0
+astunparse==1.6.3
+async-lru==2.0.4
+async-timeout==4.0.3
+attrs==23.1.0
+av==12.3.0
+awscli==1.33.43
+babel==2.16.0
+backoff==2.2.1
+backports.tarfile==1.2.0
+bcrypt==4.3.0
+beautifulsoup4==4.12.3
+bleach==6.2.0
+blinker==1.9.0
+boto3==1.34.123
+botocore==1.34.161
+Bottleneck @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_07078715-3ab7-4562-8d3d-d56b0eaa0f7dp504n_ny/croots/recipe/bottleneck_1657175566567/work
+brotlipy==0.7.0
+build==1.3.0
+cachetools==5.3.1
+certifi @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_3bzbkiv4h_/croot/certifi_1707229182618/work/certifi
+cffi @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_ab19r4bji3/croot/cffi_1670423206034/work
+charset-normalizer @ file:///tmp/build/80754af9/charset-normalizer_1630003229654/work
+chex==0.1.86
+chromadb==1.0.20
+ci-info==0.3.0
+click==8.1.7
+colorama==0.4.4
+coloredlogs==15.0.1
+comm==0.2.2
+conda==23.1.0
+conda-content-trust @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_11146a2b-93c2-444c-a378-ad4fac363e991s0r1hnp/croots/recipe/conda-content-trust_1658126383571/work
+conda-package-handling @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_5f3f459f9v/croot/conda-package-handling_1672865025324/work
+conda_package_streaming @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_58gpsa_6af/croot/conda-package-streaming_1670508144037/work
+configobj==5.0.9
+configparser==7.2.0
+contextlib2==21.6.0
+contourpy==1.0.7
+cryptography @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_8c_qoky_1b/croot/cryptography_1673298759921/work
+customtkinter==5.2.2
+cycler==0.11.0
+Cython==3.0.0
+darkdetect==0.8.0
+dataclasses-json==0.6.4
+debugpy==1.8.9
+decorator==5.1.1
+defusedxml==0.7.1
+diffusers @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_32udn0zayl/croot/diffusers-suite_1690900020348/work
+distro==1.9.0
+Django==5.1.2
+djitellopy==2.5.0
+docker==6.1.3
+docutils==0.21.2
+durationpy==0.10
+etelemetry==0.3.1
+etils==1.7.0
+exceptiongroup==1.2.0
+executing==2.1.0
+faiss-cpu==1.11.0
+fastapi==0.110.0
+fastjsonschema==2.21.0
+filelock @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_d3quwmvouf/croot/filelock_1700591194006/work
+filetype==1.2.0
+fitz==0.0.1.dev2
+Flask==3.1.0
+Flask-Cors==5.0.0
+flatbuffers==23.5.26
+flax==0.8.5
+fonttools==4.38.0
+fqdn==1.5.1
+frozenlist==1.4.1
+fsspec @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_c7sublivu7/croot/fsspec_1701286493452/work
+fvcore==0.1.5.post20221221
+gast==0.4.0
+gitdb==4.0.11
+GitPython==3.1.42
+gmpy2 @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/croot-muov7gw1/gmpy2_1645462616268/work
+google-api-core==2.19.1
+google-api-python-client==2.141.0
+google-auth==2.33.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.0.0
+google-cloud-core==2.4.1
+google-cloud-storage==2.18.2
+google-crc32c==1.5.0
+google-pasta==0.2.0
+google-resumable-media==2.7.2
+googleapis-common-protos==1.63.2
+GPUtil==1.4.0
+grpcio==1.74.0
+gunicorn==23.0.0
+h11==0.14.0
+h5py==3.9.0
+httpcore==1.0.5
+httplib2==0.22.0
+httptools==0.6.4
+httpx==0.27.0
+httpx-sse==0.4.0
+huggingface-hub @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_535oojussl/croot/huggingface_hub_1708634536173/work
+humanfriendly==10.0
+idna==3.7
+imageio==2.35.0
+importlib-metadata @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_5498c88e7n/croot/importlib_metadata-suite_1704813534254/work
+importlib_resources==6.4.0
+inference==0.16.0
+inference-cli==0.16.3
+iniconfig==2.0.0
+iopath==0.1.10
+ipykernel==6.29.5
+ipython==8.23.0
+ipywidgets==8.1.5
+isodate==0.7.2
+isoduration==20.11.0
+itsdangerous==2.2.0
+jaraco.classes==3.4.0
+jaraco.context==6.0.1
+jaraco.functools==4.1.0
+jax==0.4.30
+jaxlib==0.4.30
+jedi==0.19.2
+Jinja2 @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_7dognxkzoy/croot/jinja2_1706733627811/work
+jiter==0.10.0
+jmespath==1.0.1
+joblib==1.4.2
+json5==0.10.0
+jsonpatch==1.33
+jsonpointer==2.4
+jsonschema==4.23.0
+jsonschema-specifications==2023.12.1
+jupyter==1.1.1
+jupyter-console==6.6.3
+jupyter-events==0.10.0
+jupyter-lsp==2.2.5
+jupyter_client==8.6.3
+jupyter_core==5.7.2
+jupyter_server==2.14.2
+jupyter_server_terminals==0.5.3
+jupyterlab==4.2.6
+jupyterlab_pygments==0.3.0
+jupyterlab_server==2.27.3
+jupyterlab_widgets==3.0.13
+kagglehub==0.3.6
+keras==2.13.1
+keyring==25.5.0
+kiwisolver==1.4.4
+kubernetes==33.1.0
+langchain==0.3.27
+langchain-chroma==0.2.5
+langchain-cli==0.0.21
+langchain-community==0.3.27
+langchain-core==0.3.74
+langchain-openai==0.3.22
+langchain-text-splitters==0.3.9
+langserve==0.0.51
+langsmith==0.3.45
+lazy_loader==0.4
+libclang==16.0.6
+looseversion==1.3.0
+lxml==5.3.0
+Markdown==3.4.4
+markdown-it-py==3.0.0
+MarkupSafe @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_a84ni4pci8/croot/markupsafe_1704206002077/work
+marshmallow==3.21.1
+matplotlib==3.7.0
+matplotlib-inline==0.1.7
+mdurl==0.1.2
+mediapipe==0.10.3
+mistune==3.0.2
+ml-dtypes==0.4.0
+mmh3==5.2.0
+more-itertools==10.5.0
+mpmath @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_17iu6a8a3m/croot/mpmath_1690848269369/work
+msgpack==1.0.8
+multidict==6.0.5
+mypy-extensions==1.0.0
+mysql-connector-python==9.0.0
+nbclient==0.10.1
+nbconvert==7.16.4
+nbformat==5.10.4
+nest-asyncio==1.6.0
+networkx @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_b9af3smw_7/croot/networkx_1690562010704/work
+nh3==0.2.19
+nibabel==5.3.2
+nipype==1.10.0
+notebook==7.2.2
+notebook_shim==0.2.4
+numexpr @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_45yefq0kt6/croot/numexpr_1696515289183/work
+numpy==1.26.4
+oauthlib==3.2.2
+ollama==0.4.1
+onnxruntime==1.15.1
+openai==1.86.0
+opencv-contrib-python==4.8.0.76
+opencv-python==4.8.0.76
+opencv-python-headless==4.10.0.84
+opentelemetry-api==1.36.0
+opentelemetry-exporter-otlp-proto-common==1.36.0
+opentelemetry-exporter-otlp-proto-grpc==1.36.0
+opentelemetry-proto==1.36.0
+opentelemetry-sdk==1.36.0
+opentelemetry-semantic-conventions==0.57b0
+opt-einsum==3.3.0
+optax==0.2.3
+orbax-checkpoint==0.5.23
+orjson==3.9.15
+overrides==7.7.0
+packaging==24.1
+pandas @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_82r7p4atwy/croot/pandas_1702318000240/work/dist/pandas-2.1.4-cp310-cp310-macosx_11_0_arm64.whl#sha256=c8b7db467b7e229a08d8c41ceef1d279ae19ed4c6deb6d4dc494a3a64d00cddf
+pandocfilters==1.5.1
+parso==0.8.4
+pathlib==1.0.1
+pendulum==3.0.0
+pexpect==4.9.0
+piexif==1.1.3
+Pillow==9.4.0
+pkginfo==1.11.2
+platformdirs==4.3.6
+playsound==1.3.0
+pluggy==1.5.0
+portalocker==3.0.0
+posthog==5.4.0
+prettytable==3.11.0
+prometheus-fastapi-instrumentator==6.0.0
+prometheus_client==0.20.0
+prompt_toolkit==3.0.48
+proto-plus==1.24.0
+protobuf==5.29.5
+prov==2.1.1
+psutil @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_1310b568-21f4-4cb0-b0e3-2f3d31e39728k9coaga5/croots/recipe/psutil_1656431280844/work
+ptyprocess==0.7.0
+PuLP==2.9.0
+pure_eval==0.2.3
+puremagic==1.30
+py-cpuinfo==9.0.0
+pyasn1==0.5.0
+pyasn1-modules==0.3.0
+pybase64==1.4.2
+pycosat @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_e9xhel3kyj/croot/pycosat_1666805516297/work
+pycparser @ file:///tmp/build/80754af9/pycparser_1636541352034/work
+pydantic==2.10.2
+pydantic-settings==2.10.1
+pydantic_core==2.27.1
+pydot==3.0.1
+pygame==2.6.0
+Pygments==2.17.2
+pyOpenSSL @ file:///opt/conda/conda-bld/pyopenssl_1643788558760/work
+pyparsing==3.0.9
+pypdf==6.0.0
+PyPDF2==3.0.1
+PyPika==0.48.9
+pyproject_hooks==1.2.0
+PySocks @ file:///Users/ktietz/ci_310/pysocks_1643961536721/work
+pytest==8.3.2
+pytest-asyncio==0.21.1
+python-dateutil @ file:///tmp/build/80754af9/python-dateutil_1626374649649/work
+python-dotenv==1.0.1
+python-json-logger==2.0.7
+python-multipart==0.0.20
+pytz @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_6btwyyj8a1/croot/pytz_1695131592184/work
+pyxnat==1.6.3
+PyYAML @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_a8_sdgulmz/croot/pyyaml_1698096054705/work
+pyzmq==26.2.0
+rdflib==7.1.4
+readme_renderer==44.0
+redis==5.0.8
+referencing==0.35.1
+regex @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_c10w1rynu_/croot/regex_1696515309790/work
+requests==2.32.3
+requests-file==2.1.0
+requests-oauthlib==1.3.1
+requests-toolbelt==1.0.0
+rfc3339-validator==0.1.4
+rfc3986==2.0.0
+rfc3986-validator==0.1.1
+rich==13.5.2
+roboflow==1.1.42
+rpds-py==0.20.0
+rsa==4.7.2
+ruamel.yaml @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_aeh5mqcw49/croot/ruamel.yaml_1666304555976/work
+ruamel.yaml.clib @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_f64xdg2rww/croot/ruamel.yaml.clib_1666302244208/work
+s3transfer==0.10.2
+safetensors @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_09qdt_s9t7/croot/safetensors_1708633848061/work
+scikit-image==0.24.0
+scikit-learn==1.5.2
+scipy==1.14.0
+seaborn==0.13.2
+Send2Trash==1.8.3
+shapely==2.0.5
+shellingham==1.5.4
+simplejson==3.20.1
+six @ file:///tmp/build/80754af9/six_1644875935023/work
+skypilot==0.5.0
+smmap==5.0.1
+sniffio==1.3.1
+sounddevice==0.4.6
+soupsieve==2.6
+SQLAlchemy==2.0.29
+sqlparse==0.5.1
+sse-starlette==1.8.2
+stack-data==0.6.3
+starlette==0.36.3
+structlog==24.4.0
+supervision==0.22.0
+sympy @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_7cbpg8656h/croot/sympy_1701397648473/work
+tabulate==0.9.0
+tenacity==8.2.3
+tensorboard==2.13.0
+tensorboard-data-server==0.7.1
+tensorflow==2.13.0
+tensorflow-decision-forests==1.5.0
+tensorflow-estimator==2.13.0
+tensorflow-hub==0.16.1
+tensorflow-macos==2.13.0
+tensorflow_object_detection_api==0.1.1
+tensorflowjs==4.20.0
+tensorstore==0.1.63
+termcolor==2.3.0
+terminado==0.18.1
+tf-keras==2.15.0
+threadpoolctl==3.5.0
+tifffile==2024.8.10
+tiktoken==0.9.0
+time-machine==2.15.0
+tinycss2==1.4.0
+tldextract==5.1.2
+tokenizers @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_77bzam0w9g/croot/tokenizers_1708633828244/work
+tomli==2.0.1
+tomlkit==0.12.4
+toolz @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_362wyqvvgy/croot/toolz_1667464079070/work
+torch==2.4.0
+torchaudio==2.4.0
+torchvision==0.19.0
+tornado==6.4.2
+tqdm==4.66.5
+traitlets==5.14.3
+traits==7.0.2
+transformers @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_2d0mjdumme/croot/transformers_1708700582828/work
+twine==6.0.0
+typer==0.9.0
+types-python-dateutil==2.9.0.20241003
+typing-inspect==0.9.0
+typing-inspection==0.4.1
+typing_extensions==4.12.2
+tzdata @ file:///croot/python-tzdata_1690578112552/work
+tzlocal==5.2
+ultralytics==8.2.74
+ultralytics-thop==2.0.0
+uri-template==1.3.0
+uritemplate==4.1.1
+urllib3 @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_8fvc4z_gis/croot/urllib3_1673575619550/work
+uvicorn==0.23.2
+uvloop==0.21.0
+watchfiles==1.1.0
+wcwidth==0.2.13
+webcolors==24.11.1
+webencodings==0.5.1
+websocket-client==1.8.0
+websockets==15.0.1
+Werkzeug==3.1.3
+widgetsnbextension==4.0.13
+wrapt==1.15.0
+wurlitzer==3.1.1
+yacs==0.1.8
+yarl==1.9.4
+zipp @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_31jm3q76eq/croot/zipp_1704206913245/work
+zstandard==0.23.0
+zxing-cpp==2.2.0
